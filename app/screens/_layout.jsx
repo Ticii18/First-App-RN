@@ -1,4 +1,6 @@
 import { Tabs } from "expo-router";
+import '../styles/global.css';
+
 
 export default function ScreensLayout() {
   return (
@@ -8,9 +10,10 @@ export default function ScreensLayout() {
         options={{ title: "Dashboard", headerShown: false }}
       />
       <Tabs.Screen
-        name="ViewCountrys"
-        options={{ title: "Países", headerShown: false }}
+        name="Products"
+        options={{ title: "Gestion de productos", headerShown: false }}
       />
+      
       <Tabs.Screen
         name="logout"
         options={{
